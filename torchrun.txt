@@ -1,0 +1,1 @@
+nohup python -m torch.distributed.run --nproc_per_node=3 bc_jepa_ddp.py > outs/all_gens_tera_512.out 2>&1 &
